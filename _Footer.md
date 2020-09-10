@@ -1,1 +1,0 @@
-You can access all of the documentation for socket.io [here](https://socket.io/docs/).
