@@ -2,4 +2,4 @@
 
 ## Sections
 
-* [Website-Server Communication](../Website-Server-Communication)
+* [Website-Server Communication](./Website-Server-Communication)
