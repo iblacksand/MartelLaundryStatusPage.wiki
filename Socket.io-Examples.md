@@ -26,3 +26,8 @@ console.log(inputdata);
 ```
 
 Shortcodes can be accessed [here](./Website-Server-Communication)
+
+
+---
+
+You can access all of the documentation for socket.io [here](https://socket.io/docs/).
