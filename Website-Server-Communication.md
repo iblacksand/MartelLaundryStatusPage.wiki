@@ -5,7 +5,7 @@
 | Shortcode | Description                                                                                                                                           |
 |-----------|-------------------------------------------------------------------------------------------------------------------------------------------------------|
 | `amUser`  | Denotes the socket corresponds to a user on the website. Used as a "hello". Initialize the user with starting information. Sent from client to server |
-| `update`  | Updates all of the clients with the new information. Packet is JSON with information to fill the tables on client-side                                |
+| `updateClient`  | Updates all of the clients with the new information. Packet is JSON with information to fill the tables on client-side                                |
 
 ## JSON Format
 
