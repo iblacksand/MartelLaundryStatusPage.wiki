@@ -27,6 +27,22 @@ console.log(inputdata);
 
 Shortcodes can be accessed [here](./Website-Server-Communication)
 
+## Real Examples
+
+This is taken from [StatusPage.js](https://github.com/iblacksand/MartelLaundryStatusPage/blob/master/js/StatusPage.js)
+
+```javascript
+var socket = io(); // initialize socket
+socket.emit('amUser'); // let server know that it is a user
+socket.on('updateClient', (data) => { // base function to update tables
+    $("#wa-av").html(data.availableWashers);
+    $("#wa-next").html(data.nextWasher + ' min');
+    $("#washer-table-body").html(data.washerTable);
+    $("#dy-av").html(data.availableDryers);
+    $("#dy-next").html(data.nextDryer + ' min');
+    $("#dryer-table-body").html(data.dryerTable);
+})  
+```
 
 ---
 
