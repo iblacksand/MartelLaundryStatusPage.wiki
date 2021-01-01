@@ -37,7 +37,7 @@
 
 ### Transmitting
 
-From [Server.js](https://github.com/iblacksand/MartelLaundryStatusPage/blob/master/server.js)
+From [Server.js](https://github.com/iblacksand/MartelLaundryStatusPage/blob/master/server.js#L33)
 
 ```javascript
 socket.emit('updateClient', {washerTable: generateWasherTables(), dryerTable: generateDryerTables(), availableWashers: availableWashers, nextWasher: nextWasher, availableDryers: availableDryers, nextDryer: nextDryer}); // Send the data to the client
@@ -46,7 +46,7 @@ socket.emit('updateClient', {washerTable: generateWasherTables(), dryerTable: ge
 
 ### Receiving
 
-From [StatusPage.js](https://github.com/iblacksand/MartelLaundryStatusPage/blob/master/js/StatusPage.js)
+From [StatusPage.js](https://github.com/iblacksand/MartelLaundryStatusPage/blob/master/js/StatusPage.js#L3)
 
 ```javascript
 ```socket.on('updateClient', (data) => { // base function to update tables
