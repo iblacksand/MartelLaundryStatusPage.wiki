@@ -49,7 +49,7 @@ socket.emit('updateClient', {washerTable: generateWasherTables(), dryerTable: ge
 From [StatusPage.js](https://github.com/iblacksand/MartelLaundryStatusPage/blob/master/js/StatusPage.js#L3)
 
 ```javascript
-```socket.on('updateClient', (data) => { // base function to update tables
+socket.on('updateClient', (data) => { // base function to update tables
     $("#wa-av").html(data.availableWashers);
     $("#wa-next").html(data.nextWasher + ' min');
     $("#washer-table-body").html(data.washerTable);
@@ -57,5 +57,5 @@ From [StatusPage.js](https://github.com/iblacksand/MartelLaundryStatusPage/blob/
     $("#dy-next").html(data.nextDryer + ' min');
     $("#dryer-table-body").html(data.dryerTable);
 })  
-
+```
 
